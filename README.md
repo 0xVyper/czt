@@ -6,6 +6,8 @@
 
 <sub><code>00 —</code> <b>WHAT IT IS</b> &nbsp;<sup>概要</sup></sub>
 
+<img src="assets/cerberus.jpg" align="right" width="300" alt="Three black hound heads wreathed in smoke">
+
 `czt` is a single static binary that does three things:
 
 1. **A zero-trust channel** — run one allowlisted command on a remote host over a mutually-authenticated Ed25519 connection, in pipe mode or on a PTY, without a shell and without a login.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="104" viewBox="0 0 1000 104">
   <style>
-    .n{font-family:ui-sans-serif,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;font-size:34px;fill:#ff1f3d}
+    .n{font-family:ui-sans-serif,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;font-size:34px;fill:#e9e6e2}
     .l{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:2.2px;fill:#7b7a80}
   </style>
   <rect x=".5" y=".5" width="999" height="103" fill="#1d1d21" stroke="#1d1d21"/>

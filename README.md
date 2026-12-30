@@ -1,4 +1,4 @@
-<a href="https://github.com/0xVyper/Mihra"><img src="assets/header.svg" width="100%" alt="MIHRA — authenticated channel · process-hiding audit · detection lab"></a>
+<a href="https://github.com/0xVyper/czt"><img src="assets/header.svg" width="100%" alt="czt — authenticated channel · process-hiding audit · detection lab"></a>
 
 <img src="assets/stats.svg" width="100%" alt="6 hiding check areas · 3 lab scenarios · CGO disabled, static · 1 binary, three modes">
 

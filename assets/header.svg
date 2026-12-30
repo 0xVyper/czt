@@ -9,8 +9,8 @@
       <stop offset="1" stop-color="#050506" stop-opacity=".95"/>
     </linearGradient>
     <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ff1f3d" stop-opacity="0"/>
-      <stop offset="1" stop-color="#ff1f3d" stop-opacity=".18"/>
+      <stop offset="0" stop-color="#e9e6e2" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e9e6e2" stop-opacity=".18"/>
     </linearGradient>
     <clipPath id="c"><rect x="1" y="1" width="998" height="248"/></clipPath>
     <style>
@@ -35,26 +35,26 @@
   </g>
   <rect x=".5" y=".5" width="999" height="249" fill="none" stroke="#1d1d21"/>
   <!-- corner brackets -->
-  <g stroke="#ff1f3d" stroke-width="2" fill="none">
+  <g stroke="#e9e6e2" stroke-width="2" fill="none">
     <path d="M14 34V14H34"/><path d="M966 14H986V34"/><path d="M14 216V236H34"/><path d="M986 216V236H966"/>
   </g>
   <!-- top bar -->
-  <text x="46" y="44" class="m" font-size="12" fill="#7b7a80" letter-spacing="2">// ZERO-TRUST CHANNEL  <tspan fill="#ff1f3d">ゼロトラスト</tspan></text>
-  <circle class="led" cx="884" cy="40" r="4" fill="#ff1f3d"/>
+  <text x="46" y="44" class="m" font-size="12" fill="#7b7a80" letter-spacing="2">// ZERO-TRUST CHANNEL  <tspan fill="#e9e6e2">ゼロトラスト</tspan></text>
+  <circle class="led" cx="884" cy="40" r="4" fill="#e9e6e2"/>
   <text x="896" y="44" class="m" font-size="12" fill="#7b7a80" letter-spacing="2">ALLOWLISTED</text>
   <!-- title -->
   <g class="t" font-size="74">
-    <text class="g1" x="46" y="132" fill="#2aa5ff">MIHRA</text>
-    <text class="g2" x="46" y="132" fill="#ff1f3d">MIHRA</text>
-    <text x="46" y="132" fill="#e9e6e2">MI<tspan fill="#ff1f3d">H</tspan>RA</text>
+    <text class="g1" x="46" y="132" fill="#7b7a80">CZT</text>
+    <text class="g2" x="46" y="132" fill="#e9e6e2">CZT</text>
+    <text x="46" y="132" fill="#e9e6e2">CZT</text>
   </g>
-  <rect x="48" y="150" width="64" height="3" fill="#ff1f3d"/>
-  <text x="46" y="184" class="m" font-size="15" fill="#e9e6e2" letter-spacing="1">authenticated channel <tspan fill="#ff1f3d">·</tspan> process-hiding audit <tspan fill="#ff1f3d">·</tspan> detection lab</text>
-  <text x="46" y="214" class="m" font-size="13" fill="#7b7a80">$ a channel that inspects a compromised host must not itself be subvertible<tspan class="cur" fill="#ff1f3d">█</tspan></text>
+  <rect x="48" y="150" width="64" height="3" fill="#e9e6e2"/>
+  <text x="46" y="184" class="m" font-size="15" fill="#e9e6e2" letter-spacing="1">authenticated channel <tspan fill="#e9e6e2">·</tspan> process-hiding audit <tspan fill="#e9e6e2">·</tspan> detection lab</text>
+  <text x="46" y="214" class="m" font-size="13" fill="#7b7a80">$ a channel that inspects a compromised host must not itself be subvertible<tspan class="cur" fill="#e9e6e2">█</tspan></text>
   <!-- right block -->
   <g class="m" font-size="12" fill="#7b7a80" letter-spacing="1" text-anchor="end">
     <text x="954" y="120">BINARY <tspan fill="#e9e6e2">czt</tspan></text>
     <text x="954" y="142">KEYS <tspan fill="#e9e6e2">Ed25519</tspan></text>
-    <text x="954" y="164">CGO <tspan fill="#ff1f3d">disabled</tspan></text>
+    <text x="954" y="164">CGO <tspan fill="#e9e6e2">disabled</tspan></text>
   </g>
 </svg>

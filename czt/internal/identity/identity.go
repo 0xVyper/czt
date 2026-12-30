@@ -118,7 +118,9 @@ func Load(path string) (*Key, error) {
 	if err != nil {
 		return nil, err
 	}
-	copy(seed.Bytes(), heapKey.Seed())
+	sd := heapKey.Seed()
+	defer secmem.Zero(sd)
+	copy(seed.Bytes(), sd)
 	return fromSeed(seed)
 }
 
